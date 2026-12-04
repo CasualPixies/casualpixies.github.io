@@ -1,158 +1,196 @@
+
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
-  <title>Casual Pixies Game Dev Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casual Pixies - Game Developer Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <h1>Victor "Casual Pixies" Hostein - Portfolio</h1>
-
-  <div class="short-games-header">
-
-    <p>Hi, I'm Victor Hostein, an independant video game developer known as Casual Pixies. Welcome to my Portfolio. </p>
-
-    <div class="spacer"></div>
-
-    <h2>Main Projects</h2>
-    <p class="section-description">
-      My main games, where I explore gameplay systems,
-      storytelling and different game mechanics.
-    </p>
+  <!-- LANGUAGE BUTTON -->
+  <div class="language-switch">
+    <button id="language-button" onclick="toggleLanguage()">
+      🇫🇷 Français
+    </button>
   </div>
 
-  <!-- ===== Odyssey ===== -->
+  <!-- HEADER -->
+  <header>
+    <h1>Victor "Casual Pixies" Hostein - Portfolio</h1>
+
+    <div class="short-games-header">
+
+      <p data-i18n="intro">
+        Hi, I'm Victor Hostein, an independent video game developer known as Casual Pixies. Welcome to my Portfolio.
+      </p>
+
+      <div class="spacer"></div>
+
+      <h2 data-i18n="mainProjects">Main Projects</h2>
+
+      <p class="section-description" data-i18n="mainProjectsDescription">
+        My main games, where I explore gameplay systems,
+        storytelling and different game mechanics.
+      </p>
+
+    </div>
+  </header>
+
+  <!-- ===== ODYSSEY ===== -->
   <section class="game">
+
     <h3>Odyssey</h3>
 
     <img src="Images/OdysseyCover.png" alt="Odyssey cover" class="cover">
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/XqY9Xo2OCb8" title="YouTube video player"
-      frameborder="0" allowfullscreen>
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/XqY9Xo2OCb8"
+      title="YouTube video player"
+      frameborder="0"
+      allowfullscreen>
     </iframe>
 
-    <p>
+    <p data-i18n="odysseyDescription">
       The Trojan War is over, and the hero Odysseus attempts to return home to Ithaca...
     </p>
 
     <div class="screenshots">
-      <img src="Images/Eggee1.png">
-      <img src="Images/Olympus1.png">
-      <img src="Images/Forest1.png">
-      <img src="Images/Charon1.png">
-      <img src="Images/Scylla1.png">
-      <img src="Images/Shop.png">
+      <img src="Images/Eggee1.png" alt="Odyssey screenshot">
+      <img src="Images/Olympus1.png" alt="Odyssey screenshot">
+      <img src="Images/Forest1.png" alt="Odyssey screenshot">
+      <img src="Images/Charon1.png" alt="Odyssey screenshot">
+      <img src="Images/Scylla1.png" alt="Odyssey screenshot">
+      <img src="Images/Shop.png" alt="Odyssey screenshot">
     </div>
 
-    <a href="https://play.google.com/store/apps/details?id=com.CasualPixies.Odyssey">
+    <a href="https://play.google.com/store/apps/details?id=com.CasualPixies.Odyssey"
+       data-i18n="googlePlay">
       Download on Google Play
     </a>
 
-    <h4>Technical details</h4>
+    <h4 data-i18n="technicalDetails">Technical details</h4>
+
     <ul>
-      <li>Engine: Unity</li>
-      <li>Language: C#</li>
-      <li>Genre: Infinite Runner</li>
-      <li>Platform: Android</li>
-      <li>Role: Solo developer (Programming, UI, 3D art, FX, Sound design / Musics)</li>
+      <li data-i18n="odysseyEngine">Engine: Unity</li>
+      <li data-i18n="odysseyLanguage">Language: C#</li>
+      <li data-i18n="odysseyGenre">Genre: Infinite Runner</li>
+      <li data-i18n="odysseyPlatform">Platform: Android</li>
+      <li data-i18n="odysseyRole">Role: Solo developer (Programming, UI, 3D art, FX, Sound design / Music)</li>
     </ul>
 
-    <h4>Key features</h4>
+    <h4 data-i18n="keyFeatures">Key features</h4>
+
     <ul>
-      <li>Wind-based navigation system</li>
-      <li>Procedural obstacles</li>
-      <li>Boss fights with unique patterns</li>
+      <li data-i18n="odysseyFeature1">Wind-based navigation system</li>
+      <li data-i18n="odysseyFeature2">Procedural obstacles</li>
+      <li data-i18n="odysseyFeature3">Boss fights with unique patterns</li>
     </ul>
+
   </section>
 
-  <br>
-  <br>
-  <br>
+  <br><br><br>
 
-  <!-- ===== Freeing Birds ===== -->
+  <!-- ===== FREEING BIRDS ===== -->
   <section class="game">
+
     <h3>Freeing Birds</h3>
 
     <img src="Images/FreeingBirdsCover.jpg" alt="Freeing Birds cover" class="cover">
 
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/SoCihHAjY_I" title="YouTube video player"
-      frameborder="0" allowfullscreen>
+    <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/SoCihHAjY_I"
+      title="YouTube video player"
+      frameborder="0"
+      allowfullscreen>
     </iframe>
 
-    <p>
+    <p data-i18n="birdsDescription">
       In Freeing Birds you play different birds, each with unique one-touch gameplay mechanics.
     </p>
 
     <div class="screenshots">
-      <img src="Images/Bird1.png">
-      <img src="Images/Bird2.png">
-      <img src="Images/Bird3.png">
-      <img src="Images/Cages.png">
+      <img src="Images/Bird1.png" alt="Freeing Birds screenshot">
+      <img src="Images/Bird2.png" alt="Freeing Birds screenshot">
+      <img src="Images/Bird3.png" alt="Freeing Birds screenshot">
+      <img src="Images/Cages.png" alt="Freeing Birds screenshot">
     </div>
 
-
-    <a href="https://play.google.com/store/apps/details?id=com.CasualPixies.Odyssey">
+    <a href="https://play.google.com/store/apps/details?id=com.CasualPixies.Odyssey"
+       data-i18n="googlePlay">
       Download on Google Play
     </a>
 
-    <h4>Technical details</h4>
+    <h4 data-i18n="technicalDetails">Technical details</h4>
+
     <ul>
-      <li>Engine: Unity</li>
-      <li>Language: C#</li>
-      <li>Genre: Arcade</li>
-      <li>Platform: Android</li>
-      <li>Role: Solo developer (Game design, Programming, UI, 2D art, FX, Sound design / Musics)</li>
+      <li data-i18n="birdsEngine">Engine: Unity</li>
+      <li data-i18n="birdsLanguage">Language: C#</li>
+      <li data-i18n="birdsGenre">Genre: Arcade</li>
+      <li data-i18n="birdsPlatform">Platform: Android</li>
+      <li data-i18n="birdsRole">Role: Solo developer (Game design, Programming, UI, 2D art, FX, Sound design / Music)</li>
     </ul>
 
-    <h4>Key features</h4>
+    <h4 data-i18n="keyFeatures">Key features</h4>
+
     <ul>
-      <li>Multiple playable characters</li>
-      <li>One-touch mechanics</li>
-      <li>Progression system</li>
+      <li data-i18n="birdsFeature1">Multiple playable characters</li>
+      <li data-i18n="birdsFeature2">One-touch mechanics</li>
+      <li data-i18n="birdsFeature3">Progression system</li>
     </ul>
+
   </section>
 
   <hr>
 
-  <!-- ===== Charon's Legacy ===== -->
+  <!-- ===== CHARON'S LEGACY ===== -->
   <section class="game">
-    <h3>Work in progress : Charon's Legacy</h3>
-    <span class="project-status">IN DEVELOPMENT</span>
 
-    <img src="Images/CharonsLegacy_Jaquette.png" alt="Charon's Legacy cover" class="cover">
+    <h3 data-i18n="charonTitle">Work in progress: Charon's Legacy</h3>
 
-    <p>
+    <span class="project-status" data-i18n="development">
+      IN DEVELOPMENT
+    </span>
+
+    <img src="Images/CharonsLegacy_Jaquette.png"
+         alt="Charon's Legacy cover"
+         class="cover">
+
+    <p data-i18n="charonDescription">
       Play as Charon, the smuggler of the dead, in a 3D action-adventure where each enemy becomes a resource.
       Fight, extract and manipulate souls to explore a fragmented mythological world and uncover the truth behind the
       conflict between Titans and Olympians.
     </p>
 
     <div class="screenshots">
-      <img src="Images/CL1.png">
-      <img src="Images/CL2.png">
-      <img src="Images/CL3.png">
-      <img src="Images/CL4.png">
+      <img src="Images/CL1.png" alt="Charon's Legacy screenshot">
+      <img src="Images/CL2.png" alt="Charon's Legacy screenshot">
+      <img src="Images/CL3.png" alt="Charon's Legacy screenshot">
+      <img src="Images/CL4.png" alt="Charon's Legacy screenshot">
     </div>
 
-    <h4>Technical details</h4>
+    <h4 data-i18n="technicalDetails">Technical details</h4>
+
     <ul>
-      <li>Engine: Unity</li>
-      <li>Language: C#</li>
-      <li>Genre: Action-adventure</li>
-      <li>Platform: PC / Consoles</li>
-      <li>Role: Developer (Programming, FX, UI, Level building)</li>
+      <li data-i18n="charonEngine">Engine: Unity</li>
+      <li data-i18n="charonLanguage">Language: C#</li>
+      <li data-i18n="charonGenre">Genre: Action-adventure</li>
+      <li data-i18n="charonPlatform">Platform: PC / Consoles</li>
+      <li data-i18n="charonRole">Role: Developer (Programming, FX, UI, Level building)</li>
     </ul>
 
-    <h4>Key features</h4>
+    <h4 data-i18n="keyFeatures">Key features</h4>
+
     <ul>
-      <li>Metroidvania-like progression</li>
-      <li>Exploration and puzzles</li>
-      <li>Action and boss fights</li>
-      <li>Spells and skills systems</li>
+      <li data-i18n="charonFeature1">Metroidvania-like progression</li>
+      <li data-i18n="charonFeature2">Exploration and puzzles</li>
+      <li data-i18n="charonFeature3">Action and boss fights</li>
+      <li data-i18n="charonFeature4">Spells and skills systems</li>
     </ul>
+
   </section>
 
   <hr>
@@ -161,26 +199,40 @@
   <section class="short-games-section">
 
     <div class="short-games-header">
-      <span class="section-label">GAME JAM PROJECTS</span>
-      <h2>Short Games</h2>
-      <p>
+
+      <span class="section-label" data-i18n="gameJamProjects">
+        GAME JAM PROJECTS
+      </span>
+
+      <h2 data-i18n="shortGames">Short Games</h2>
+
+      <p data-i18n="shortGamesDescription">
         Small-scale projects developed during game jams,
         exploring unusual concepts and creative gameplay.
       </p>
+
     </div>
 
     <!-- ===== OPALE ===== -->
     <article class="short-game">
+
       <div class="short-game-heading">
+
         <div>
           <span class="game-tag">BRACKEYS GAME JAM</span>
+
           <h3>Opale</h3>
-          <img src="Images/Opale1.png" alt="Opale's cover" class="cover">
+
+          <img src="Images/Opale1.png" alt="Opale cover" class="cover">
         </div>
-        <span class="game-duration">1 WEEK PROJECT</span>
+
+        <span class="game-duration" data-i18n="oneWeek">
+          1 WEEK PROJECT
+        </span>
+
       </div>
 
-      <p>
+      <p data-i18n-html="opaleDescription">
         As you wake up on a strange island, a mysterious figure
         calling herself the Princess tasks you with uncovering
         the whereabouts of her missing jewel: the Opale.
@@ -198,36 +250,55 @@
       </div>
 
       <div class="short-game-footer">
-        <a class="itch-button" href="https://casualpixies.itch.io/opale" target="_blank" rel="noopener noreferrer">
+
+        <a class="itch-button"
+           href="https://casualpixies.itch.io/opale"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-i18n="playItch">
           Play on itch.io ↗
         </a>
+
         <span>Unity · C# · Exploration / Puzzle</span>
+
       </div>
 
       <details class="short-game-details">
-        <summary>Technical details</summary>
+
+        <summary data-i18n="technicalDetails">Technical details</summary>
+
         <ul>
-          <li>Engine: Unity</li>
-          <li>Language: C#</li>
-          <li>Genre: Narration / Exploration / Puzzle</li>
-          <li>Platform: Web / Windows</li>
-          <li>Role: Solo developer (Programming, UI, 3D art, FX)</li>
+          <li data-i18n="opaleEngine">Engine: Unity</li>
+          <li data-i18n="opaleLanguage">Language: C#</li>
+          <li data-i18n="opaleGenre">Genre: Narrative / Exploration / Puzzle</li>
+          <li data-i18n="opalePlatform">Platform: Web / Windows</li>
+          <li data-i18n="opaleRole">Role: Solo developer (Programming, UI, 3D art, FX)</li>
         </ul>
+
       </details>
+
     </article>
 
     <!-- ===== WEIRDOMINO ===== -->
     <article class="short-game">
+
       <div class="short-game-heading">
+
         <div>
           <span class="game-tag">OFFICIAL UNITY GAME JAM</span>
+
           <h3>Weirdomino</h3>
-          <img src="Images/Weirdomino1.png" alt="Weirdomino's cover" class="cover">
+
+          <img src="Images/Weirdomino1.png" alt="Weirdomino cover" class="cover">
         </div>
-        <span class="game-duration">1 WEEK PROJECT</span>
+
+        <span class="game-duration" data-i18n="oneWeek">
+          1 WEEK PROJECT
+        </span>
+
       </div>
 
-      <p>
+      <p data-i18n-html="weirdominoDescription">
         Weirdomino is a simple domino game with a few gameplay
         twists, where you face off against weird and colorful
         characters.
@@ -244,22 +315,33 @@
       </div>
 
       <div class="short-game-footer">
-        <a class="itch-button" href="https://casualpixies.itch.io/weirdomino" target="_blank" rel="noopener noreferrer">
+
+        <a class="itch-button"
+           href="https://casualpixies.itch.io/weirdomino"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-i18n="playItch">
           Play on itch.io ↗
         </a>
+
         <span>Unity · C# · Board Game</span>
+
       </div>
 
       <details class="short-game-details">
-        <summary>Technical details</summary>
+
+        <summary data-i18n="technicalDetails">Technical details</summary>
+
         <ul>
-          <li>Engine: Unity</li>
-          <li>Language: C#</li>
-          <li>Genre: Board game</li>
-          <li>Platform: Web</li>
-          <li>Role: Solo developer (Programming, UI, 3D/2D art, FX)</li>
+          <li data-i18n="weirdominoEngine">Engine: Unity</li>
+          <li data-i18n="weirdominoLanguage">Language: C#</li>
+          <li data-i18n="weirdominoGenre">Genre: Board game</li>
+          <li data-i18n="weirdominoPlatform">Platform: Web</li>
+          <li data-i18n="weirdominoRole">Role: Solo developer (Programming, UI, 3D/2D art, FX)</li>
         </ul>
+
       </details>
+
     </article>
 
   </section>
@@ -268,35 +350,253 @@
 
   <!-- ===== CONTACT ===== -->
   <section>
-    <h2>Contact & Networks</h2>
 
-    <p>You can reach me or follow my work here:</p>
+    <h2 data-i18n="contactTitle">Contact & Networks</h2>
+
+    <p data-i18n="contactDescription">
+      You can reach me or follow my work here:
+    </p>
 
     <ul>
       <li>Email: casualpixies@outlook.fr</li>
+
       <li>
         <a href="https://www.linkedin.com/in/victor-hostein-a744781a6/">
           LinkedIn
         </a>
       </li>
+
       <li>
         <a href="https://casualpixies.itch.io/">
           Itch.io
         </a>
       </li>
+
       <li>
         <a href="https://www.instagram.com/casual.pixies/">
           Instagram
         </a>
       </li>
+
       <li>
         <a href="https://www.fiverr.com/s/50bWeRz">
-          Fiveer
+          Fiverr
         </a>
       </li>
     </ul>
+
   </section>
 
-</body>
+  <!-- ===== LANGUAGE SCRIPT ===== -->
+  <script>
 
+    const translations = {
+
+      en: {
+
+        intro: "Hi, I'm Victor Hostein, an independent video game developer known as Casual Pixies. Welcome to my Portfolio.",
+        mainProjects: "Main Projects",
+        mainProjectsDescription: "My main games, where I explore gameplay systems, storytelling and different game mechanics.",
+
+        odysseyDescription: "The Trojan War is over, and the hero Odysseus attempts to return home to Ithaca...",
+        googlePlay: "Download on Google Play",
+        technicalDetails: "Technical details",
+        keyFeatures: "Key features",
+
+        odysseyEngine: "Engine: Unity",
+        odysseyLanguage: "Language: C#",
+        odysseyGenre: "Genre: Infinite Runner",
+        odysseyPlatform: "Platform: Android",
+        odysseyRole: "Role: Solo developer (Programming, UI, 3D art, FX, Sound design / Music)",
+
+        odysseyFeature1: "Wind-based navigation system",
+        odysseyFeature2: "Procedural obstacles",
+        odysseyFeature3: "Boss fights with unique patterns",
+
+        birdsDescription: "In Freeing Birds you play different birds, each with unique one-touch gameplay mechanics.",
+        birdsEngine: "Engine: Unity",
+        birdsLanguage: "Language: C#",
+        birdsGenre: "Genre: Arcade",
+        birdsPlatform: "Platform: Android",
+        birdsRole: "Role: Solo developer (Game design, Programming, UI, 2D art, FX, Sound design / Music)",
+
+        birdsFeature1: "Multiple playable characters",
+        birdsFeature2: "One-touch mechanics",
+        birdsFeature3: "Progression system",
+
+        charonTitle: "Work in progress: Charon's Legacy",
+        development: "IN DEVELOPMENT",
+        charonDescription: "Play as Charon, the smuggler of the dead, in a 3D action-adventure where each enemy becomes a resource. Fight, extract and manipulate souls to explore a fragmented mythological world and uncover the truth behind the conflict between Titans and Olympians.",
+
+        charonEngine: "Engine: Unity",
+        charonLanguage: "Language: C#",
+        charonGenre: "Genre: Action-adventure",
+        charonPlatform: "Platform: PC / Consoles",
+        charonRole: "Role: Developer (Programming, FX, UI, Level building)",
+
+        charonFeature1: "Metroidvania-like progression",
+        charonFeature2: "Exploration and puzzles",
+        charonFeature3: "Action and boss fights",
+        charonFeature4: "Spells and skills systems",
+
+        gameJamProjects: "GAME JAM PROJECTS",
+        shortGames: "Short Games",
+        shortGamesDescription: "Small-scale projects developed during game jams, exploring unusual concepts and creative gameplay.",
+
+        oneWeek: "1 WEEK PROJECT",
+        opaleDescription: "As you wake up on a strange island, a mysterious figure calling herself the Princess tasks you with uncovering the whereabouts of her missing jewel: the Opale.<br><br>Opale is an open-world 3D game mixing narration, exploration, and puzzles. Explore this strange black-and-white world and solve the most twisted of cases.",
+
+        playItch: "Play on itch.io ↗",
+
+        opaleEngine: "Engine: Unity",
+        opaleLanguage: "Language: C#",
+        opaleGenre: "Genre: Narrative / Exploration / Puzzle",
+        opalePlatform: "Platform: Web / Windows",
+        opaleRole: "Role: Solo developer (Programming, UI, 3D art, FX)",
+
+        weirdominoDescription: "Weirdomino is a simple domino game with a few gameplay twists, where you face off against weird and colorful characters.<br><br>Weirdomino blends a 3D environment with hand-drawn 2D cartoons, creating a unique and colorful visual style.",
+
+        weirdominoEngine: "Engine: Unity",
+        weirdominoLanguage: "Language: C#",
+        weirdominoGenre: "Genre: Board game",
+        weirdominoPlatform: "Platform: Web",
+        weirdominoRole: "Role: Solo developer (Programming, UI, 3D/2D art, FX)",
+
+        contactTitle: "Contact & Networks",
+        contactDescription: "You can reach me or follow my work here:"
+
+      },
+
+      fr: {
+
+        intro: "Bonjour, je suis Victor Hostein, développeur de jeux vidéo indépendant connu sous le nom de Casual Pixies. Bienvenue sur mon portfolio.",
+        mainProjects: "Projets principaux",
+        mainProjectsDescription: "Mes principaux jeux, dans lesquels j'explore différents systèmes de gameplay, la narration et des mécaniques de jeu variées.",
+
+        odysseyDescription: "La guerre de Troie est terminée, et le héros Ulysse tente de rentrer chez lui, à Ithaque...",
+        googlePlay: "Télécharger sur Google Play",
+        technicalDetails: "Détails techniques",
+        keyFeatures: "Caractéristiques principales",
+
+        odysseyEngine: "Moteur : Unity",
+        odysseyLanguage: "Langage : C#",
+        odysseyGenre: "Genre : Endless Runner",
+        odysseyPlatform: "Plateforme : Android",
+        odysseyRole: "Rôle : Développeur solo (Programmation, UI, Modélisation 3D, FX, Sound design / Musique)",
+
+        odysseyFeature1: "Système de navigation basé sur le vent",
+        odysseyFeature2: "Obstacles générés procéduralement",
+        odysseyFeature3: "Combats de boss avec des patterns uniques",
+
+        birdsDescription: "Dans Freeing Birds, vous incarnez différents oiseaux, chacun possédant ses propres mécaniques de gameplay à une touche.",
+        birdsEngine: "Moteur : Unity",
+        birdsLanguage: "Langage : C#",
+        birdsGenre: "Genre : Arcade",
+        birdsPlatform: "Plateforme : Android",
+        birdsRole: "Rôle : Développeur solo (Game design, Programmation, UI, Graphismes 2D, FX, Sound design / Musique)",
+
+        birdsFeature1: "Plusieurs personnages jouables",
+        birdsFeature2: "Mécaniques de jeu à une touche",
+        birdsFeature3: "Système de progression",
+
+        charonTitle: "En développement : Charon's Legacy",
+        development: "EN DÉVELOPPEMENT",
+        charonDescription: "Incarnez Charon, le passeur des morts, dans un jeu d'action-aventure en 3D où chaque ennemi devient une ressource. Combattez, extrayez et manipulez les âmes pour explorer un monde mythologique fragmenté et découvrir la vérité derrière le conflit entre les Titans et les Olympiens.",
+
+        charonEngine: "Moteur : Unity",
+        charonLanguage: "Langage : C#",
+        charonGenre: "Genre : Action-aventure",
+        charonPlatform: "Plateforme : PC / Consoles",
+        charonRole: "Rôle : Développeur (Programmation, FX, UI, Level building)",
+
+        charonFeature1: "Progression de type Metroidvania",
+        charonFeature2: "Exploration et énigmes",
+        charonFeature3: "Action et combats de boss",
+        charonFeature4: "Système de sorts et de compétences",
+
+        gameJamProjects: "PROJETS GAME JAM",
+        shortGames: "Jeux courts",
+        shortGamesDescription: "Des projets de petite envergure développés lors de game jams, explorant des concepts originaux et des mécaniques de jeu créatives.",
+
+        oneWeek: "PROJET D'UNE SEMAINE",
+
+        opaleDescription: "À votre réveil sur une île étrange, une mystérieuse figure se faisant appeler la Princesse vous charge de retrouver son précieux bijou disparu : l'Opale.<br><br>Opale est un jeu 3D en monde ouvert mêlant narration, exploration et énigmes. Explorez cet étrange monde en noir et blanc et résolvez les affaires les plus insolites.",
+
+        playItch: "Jouer sur itch.io ↗",
+
+        opaleEngine: "Moteur : Unity",
+        opaleLanguage: "Langage : C#",
+        opaleGenre: "Genre : Narration / Exploration / Énigmes",
+        opalePlatform: "Plateforme : Web / Windows",
+        opaleRole: "Rôle : Développeur solo (Programmation, UI, Modélisation 3D, FX)",
+
+        weirdominoDescription: "Weirdomino est un jeu de dominos revisité avec quelques surprises de gameplay, dans lequel vous affrontez des personnages hauts en couleur.<br><br>Weirdomino mélange un environnement 3D avec des personnages en 2D dessinés à la main, créant ainsi un style visuel unique et coloré.",
+
+        weirdominoEngine: "Moteur : Unity",
+        weirdominoLanguage: "Langage : C#",
+        weirdominoGenre: "Genre : Jeu de société",
+        weirdominoPlatform: "Plateforme : Web",
+        weirdominoRole: "Rôle : Développeur solo (Programmation, UI, Graphismes 3D/2D, FX)",
+
+        contactTitle: "Contact & Réseaux",
+        contactDescription: "Vous pouvez me contacter ou suivre mon travail ici :"
+
+      }
+
+    };
+
+    let currentLanguage = localStorage.getItem("language") || "en";
+
+    function updateLanguage() {
+
+      // Update all standard text elements
+      document.querySelectorAll("[data-i18n]").forEach(element => {
+
+        const key = element.getAttribute("data-i18n");
+
+        if (translations[currentLanguage][key]) {
+          element.textContent = translations[currentLanguage][key];
+        }
+
+      });
+
+      // Update elements containing HTML (line breaks)
+      document.querySelectorAll("[data-i18n-html]").forEach(element => {
+
+        const key = element.getAttribute("data-i18n-html");
+
+        if (translations[currentLanguage][key]) {
+          element.innerHTML = translations[currentLanguage][key];
+        }
+
+      });
+
+      // Update document language
+      document.documentElement.lang = currentLanguage;
+
+      // Update button
+      const button = document.getElementById("language-button");
+
+      button.textContent = currentLanguage === "en"
+        ? "🇫🇷 Français"
+        : "🇬🇧 English";
+
+    }
+
+    function toggleLanguage() {
+
+      currentLanguage = currentLanguage === "en" ? "fr" : "en";
+
+      localStorage.setItem("language", currentLanguage);
+
+      updateLanguage();
+
+    }
+
+    // Apply saved language when page loads
+    updateLanguage();
+
+  </script>
+
+</body>
 </html>
